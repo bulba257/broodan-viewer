@@ -80,9 +80,13 @@ docs/                Ukrainian user guide and release checksums
 
 Version 1.7 was cross-compiled with Rust 1.101.0 and MinGW-w64 GCC 14, producing a native x86-64 Windows GUI executable with system DLL dependencies only. Import/export round-trips and camera/game geometry tests passed. Off-screen OpenGL validation covered the renderer, temporary effects, game scoring/restart and the unified rounded frame at multiple DPI sizes. The exact final Windows GUI was not launched in the cloud test environment; a real Windows launch remains the final platform check.
 
-## Credits and license
+## Contributors
 
-- **Project:** bulba257 (bulbu)
-- **Development assistance:** Богдан (ChatGPT / Codex)
+- **Project and product direction:** [@bulba257](https://github.com/bulba257) (bulbu)
+- **AI-assisted development:** Богдан (ChatGPT / Codex)
+
+See [CONTRIBUTORS.md](CONTRIBUTORS.md) for contributor roles.
+
+## License
 
 Original Broodan Viewer source and documentation are publicly viewable, with [all rights reserved](LICENSE). Public access does not grant an open-source license for the original project. Bundled third-party components remain under their own licenses. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) and the license files beside the bundled parser sources.
