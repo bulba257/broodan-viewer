@@ -4,6 +4,21 @@
 
 Broodan Viewer is a small native Windows x64 application for opening, inspecting and converting static 3D models. It uses Win32/GDI for the interface and the system OpenGL driver for rendering. No browser, game engine, .NET runtime, Blender installation or internet connection is required to run the portable application.
 
+## Demo
+
+![Broodan Viewer orbit demo](docs/demo/broodan-viewer-v1.7-orbit.gif)
+
+*Rendered preview from the v1.7 renderer and interface layout, using an original demo model.*
+
+<details>
+<summary>View full-resolution screenshots</summary>
+
+![Viewer with an original spacecraft model](docs/demo/broodan-viewer-v1.7-preview.png)
+
+![Broodan Flight preview](docs/demo/broodan-flight-v1.7-preview.png)
+
+</details>
+
 ## Features
 
 - Open FBX (binary and ASCII), GLB, glTF 2.0 and Wavefront OBJ/MTL models with supported base-color textures.
@@ -12,6 +27,12 @@ Broodan Viewer is a small native Windows x64 application for opening, inspecting
 - Export static geometry to GLB, glTF or OBJ. The source file is never overwritten by the viewer.
 - A compact Ukrainian interface, dark/light themes, customizable accent and background, and local camera settings.
 - Two playful optional extras: a temporary particle/stain effect and **Broodan Flight**, in which the currently loaded 3D model becomes the playable avatar.
+
+### Broodan Flight
+
+![Broodan Flight gameplay preview](docs/demo/broodan-flight-v1.7-gameplay.gif)
+
+*Play as the currently opened 3D model.*
 
 ## Downloads
 
