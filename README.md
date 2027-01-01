@@ -15,7 +15,9 @@ Broodan Viewer is a small native Windows x64 application for opening, inspecting
 
 ## Downloads
 
-The portable Windows release package is named `BroodanViewer-v1.7-portable-x64.zip` (about 0.97 MB). After it is published to the [repository's Releases page](https://github.com/bulba257/broodan-viewer/releases), download and extract it, then run `BroodanViewer.exe`. A standalone EXE may also be provided. No installer is needed.
+**[Download Broodan Viewer for Windows x64 (ZIP)](https://github.com/bulba257/broodan-viewer/releases/latest)** · [All releases](https://github.com/bulba257/broodan-viewer/releases)
+
+Download the latest portable ZIP (about 0.97 MB), extract it and run the included EXE. A standalone EXE and a source ZIP are also available in release 1.7. No installer is needed.
 
 **Requirements:** 64-bit Windows 10 or 11 and a working system OpenGL driver. Rendering large models may be slower on software-only or older drivers. The application is not signed by a known publisher.
 
