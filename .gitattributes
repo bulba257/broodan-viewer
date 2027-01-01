@@ -1,0 +1,10 @@
+* text=auto
+*.sh text eol=lf
+*.py text eol=lf
+# Preserve original bundled C source and binary asset bytes.
+importer/vendor/** -text
+res/*.ico binary
+res/*.zip binary
+importer/tests/fixtures/assets/*.png binary
+importer/tests/fixtures/assets/*.bin binary
+importer/tests/fixtures/*.glb binary

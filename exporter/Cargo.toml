@@ -1,0 +1,10 @@
+[package]
+name = "brudan_export"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+brudan_import = { path = "../importer" }
+serde_json = "1"
+png = "0.17"
+base64 = "0.22"

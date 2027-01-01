@@ -1,0 +1,17 @@
+[package]
+name = "brudan-viewer"
+version = "1.7.0"
+edition = "2021"
+publish = false
+license-file = "LICENSE"
+description = "Lightweight, portable 3D model viewer and converter for Windows, built with Rust."
+build = "build.rs"
+[dependencies]
+brudan_import = { path = "importer" }
+brudan_export = { path = "exporter" }
+[profile.release]
+opt-level = "s"
+lto = "thin"
+codegen-units = 1
+panic = "abort"
+strip = true

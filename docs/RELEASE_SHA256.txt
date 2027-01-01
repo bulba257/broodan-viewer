@@ -1,0 +1,12 @@
+Original Broodan Viewer 1.7 portable release (not bundled in this source repository)
+
+b0ccf11304065d94359e73ad6262c9634a2e45f0ce4f13ef525faec8ddefa739  BroodanViewer-v1.7.exe
+70c589891a13456d75c6c97ea46955e238e0fe79b2e30021245a05f69af107d6  BroodanViewer-v1.7-portable-x64.zip
+
+Original sizes: 1351680 bytes (EXE); 965094 bytes (ZIP).
+
+Tested build: Rust 1.101.0, x86_64-pc-windows-gnu, MinGW-w64 GCC 14-posix.
+The source repository's build helper remaps local paths and adds the original
+project's rights notice to newly packaged releases. Thus a fresh build/package
+can have a different binary or ZIP hash while retaining the same source and
+functionality. Always publish the hash of the exact asset that is uploaded.
